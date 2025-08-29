@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Products — Novacart</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-white shadow">
+<div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+<a href="index.html" class="font-extrabold text-xl">Nova<span class="text-gray-500">Cart</span></a>
+<nav class="hidden md:flex gap-4 items-center">
+<a href="index.html">Home</a>
+<a href="products.html" class="font-medium">Products</a>
+<a href="contact.html">Contact</a>
+<a href="cart.html" class="px-3 py-1.5 bg-gray-900 text-white rounded-lg">Cart (<span id="nav-cart-count-2">0</span>)</a>
+</nav>
+<button id="mobile-open-2" class="md:hidden">☰</button>
+</div>
+</header>
+
+
+<main class="max-w-6xl mx-auto px-4 py-8">
+<div class="flex items-center justify-between mb-6">
+<h1 class="text-2xl font-bold">Products</h1>
+<div class="flex gap-2 items-center">
+<input id="search" type="search" placeholder="Search product..." class="px-3 py-2 rounded-lg border" />
+<select id="filter-cat" class="px-3 py-2 rounded-lg border">
+<option value="All">All</option>
+</select>
+</div>
+</div>
+
+
+<!-- Products Grid -->
+<div id="products-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+  <!-- Product 1 -->
+  <a href="https://www.amazon.com/PlayStation-4-500GB-Console-Certified-Refurbished/dp/B07D5M7SNW/ref=sr_1_1?crid=2FDZ7MCYNEN5U&dib=eyJ2IjoiMSJ9.4Dd4bUTNQptFwmC96GvIUROsSIiKCH6ogZiENwTkHO6tP-Wxr55zHBPcHSKuI5sQUIsshlWo-2EP5JCv5HhkjXzng4Vvk3IsrdcMY2hkZiIuWbzAQp1kkv_Hq0AZrqu4wxQfdkQbcoLNDk9fJwIViexqy9Jz8sWKuL-gPVao6yipF1xxVvtpnqzp8RebB-G_RhRO83LlcvM7yl9F-FqEnTSXNlp2VA9PZKBKS_hgVyk.puC3Zh9AtzJRBUWfzUX-8mbxMNE6qvmoZ1GRL-EZFyU&dib_tag=se&keywords=ps4&qid=1756460796&sprefix=%2Caps%2C769&sr=8-1" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/51ROi4d4puL._SX522_.jpg" alt="Rave Headphones" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">PS4</h2>
+    <p class="text-gray-600">$178.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 2 -->
+  <a href="https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo0MTI0MTQzNDgxMjQzNzA5OjE3NTY0NjExMDE6c3BfYXRmOjMwMDg5NDk4MDA4MzIwMjo6MDo6&url=%2FTouchscreen-Bluetooth-Calling-Tracking-Waterproof%2Fdp%2FB0FDQFTG96%2Fref%3Dsr_1_1_sspa%3Fcrid%3D3FCEUVXMYWTYF%26dib%3DeyJ2IjoiMSJ9.A5YzTcG1gJOTsWPMmhMNFAkO_7gYC1Wz4Gqg2LgYfed4ieTr-hFjmlj81FxzjCxlyxCQsQbUtO75gyMx4DTLt8CzlsstHG8Dn92E1bmiLQDr3DkBJ7Iw0KCYZoykpbP7OZaQ-VRpkjM2PJt22xCCa_Se26FLq1hyERpoxbxlkqd3vUvNskH7CJIaEevQEH65abAnrlcNDiR7R0_1hb62rgkRzQ7ux1OLn8Msn7PJOW4.CQZcPded622jaK1OVsE6VPILhjXoEgWiPkl45gS4m1Q%26dib_tag%3Dse%26keywords%3Dsmart%2Bwatch%26qid%3D1756461101%26sprefix%3Dsmart%252Caps%252C373%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61IZGlU2YIL.__AC_SX300_SY300_QL70_FMwebp_.jpg" alt="Smart Watch" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Smart Watch</h2>
+    <p class="text-gray-600">$29.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 3 -->
+  <a href="https://www.amazon.com/KAIGERR-Computer-Processor-Windows-Business/dp/B0FMFF5QRF/ref=sr_1_4?crid=2HNJIK0ES2F4V&dib=eyJ2IjoiMSJ9.PDkGqIEDRgLd05y1qu1NanlfmHkSQgDzin2yn_X8ZD3vvXJadNUwR65wuc2exzvlwoTbDCF6C6jyMDCUuvmwZNWrhuqbttaapMKecMFZZ-tI_rsAKdOqcVbRt7cBkZ3x48e26ojnZ5UiGzilExG96r9j6w6NmP0tTWgAgyUWof9XwOdo5ccpVCkS27rbO17ZRYoak7cADY7cNGyFPIVO491-PZP0TglgTfDztWJVBi0.N_7lQr0-RXHKnfdZqubFY56LfMMYDDnizVzx3peFAcA&dib_tag=se&keywords=laptop&qid=1756483839&sprefix=lap%2Caps%2C782&sr=8-4" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/71a8eNpIHTL._AC_SX425_.jpg" alt="Gaming Laptop" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Gaming Laptop</h2>
+    <p class="text-gray-600">$379.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 4 -->
+  <a href="https://www.amazon.com/Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=sr_1_2?crid=5E73Z8PLMOLZ&dib=eyJ2IjoiMSJ9.l4dlEjSZkyZT22U9x1wTNSkmIJeexBAI9XK5wRlf5_r9ce-y-I1mZqfhmDeJTh9SnLlcQlOQVnYo6SweokK7IoJtIhcJ-BtYVCdKJ5JA0E2jMcN7IYg02thqqaKK4PMSQs8LcDxCGJRbA2yd35kuK_1Uxdjrsxzd6OuW_Rhl7zqQ56MO9qU5VepX-kd-NEvLzVnkU7XbKzuNS36ymt5EQPiKRABbRxHS-7sYfZ129Tc.VL-TyXoXJIvm5uVWxJpuALlAg9DITpYvLqA6gZMnAkI&dib_tag=se&keywords=14&qid=1756461184&sprefix=1%2Caps%2C323&sr=8-2" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61WUSYIQdKL.__AC_SX300_SY300_QL70_FMwebp_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">iPhone 14</h2>
+    <p class="text-gray-600">$799.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 5 -->
+  <a href="https://www.amazon.com/MSI-Codex-Gaming-Desktop-A8NVP-436US/dp/B0F15TM77B/ref=sr_1_2?_encoding=UTF8&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&dib=eyJ2IjoiMSJ9.nT6IE53AC-z9ZyNjetcZ9JfEnAFeE8TEtERFJzZpfmSwUzzptuAZ7l1Dy5Yf4F0qv5_QeTHASgr98TAlmQVcZFXTx26wpEDRgDRK8bYKA6wmrD8438Nuh6tvXlDwflRSIzk4AQJ7FdbH8JGBLXYPXt5ZPwtsHnMbdV5Li1F2O6DPK0PtfhSke6Ibe7hl9ApORy9HFacNCrhgrMMDNT81yUvH8tvIdTLkykGhMKee8f5jLa75oFvh_4k39rNySsy1d4loVnK1EzkbTsjZbOKZSBm7XXNTVFzlfqAW_GcSkaU.wkXEyZ3W0_LbxpCnOYOo3Goi5xEPQ8LTiPnqiyFbtts&dib_tag=se&keywords=gaming&pd_rd_r=bbfbd838-dc7b-4d42-b0fd-b7ed76ab017f&pd_rd_w=LcTJT&pd_rd_wg=VajCe&qid=1756491332&sr=8-2" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/71Z1Bk+8Z4L._AC_SY300_SX300_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Gaming CPU</h2>
+    <p class="text-gray-600">$1,699.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 6 -->
+  <a href="https://www.amazon.com/BENGOO-G9000-Controller-Cancelling-Headphones/dp/B01H6GUCCQ/ref=sr_1_12?_encoding=UTF8&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&dib=eyJ2IjoiMSJ9.nT6IE53AC-z9ZyNjetcZ9JfEnAFeE8TEtERFJzZpfmSwUzzptuAZ7l1Dy5Yf4F0qv5_QeTHASgr98TAlmQVcZFXTx26wpEDRgDRK8bYKA6wmrD8438Nuh6tvXlDwflRSIzk4AQJ7FdbH8JGBLXYPXt5ZPwtsHnMbdV5Li1F2O6DPK0PtfhSke6Ibe7hl9ApORy9HFacNCrhgrMMDNT81yUvH8tvIdTLkykGhMKee8f5jLa75oFvh_4k39rNySsy1d4loVnK1EzkbTsjZbOKZSBm7XXNTVFzlfqAW_GcSkaU.wkXEyZ3W0_LbxpCnOYOo3Goi5xEPQ8LTiPnqiyFbtts&dib_tag=se&keywords=gaming&pd_rd_r=bbfbd838-dc7b-4d42-b0fd-b7ed76ab017f&pd_rd_w=LcTJT&pd_rd_wg=VajCe&qid=1756491332&sr=8-12" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61LMoWAyWRL._AC_SX425_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Headphones</h2>
+    <p class="text-gray-600">$18.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 7 -->
+  <a href="https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3MTk4NTIxNzA0NTgxODg0OjE3NTY0OTE5ODU6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDE1NDQ3Mzg4NzkwMjo6MDo6&url=%2FAULA-Keyboard-Backlit-Computer-Windows%2Fdp%2FB0B3RJML38%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.af2622b9-f19b-41dc-b23f-021a373653f2%253Aamzn1.sym.af2622b9-f19b-41dc-b23f-021a373653f2%26crid%3D2EBMO9O298B5F%26cv_ct_cx%3Dkeyboard%26keywords%3Dkeyboard%26pd_rd_i%3DB0B3RJML38%26pd_rd_r%3Dde458296-caf8-4779-ba08-86fe937df513%26pd_rd_w%3DEKFT6%26pd_rd_wg%3DiA8HE%26pf_rd_p%3Daf2622b9-f19b-41dc-b23f-021a373653f2%26pf_rd_r%3D0X80N9F6GEM2BK0C589A%26qid%3D1756491985%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dke%252Caps%252C508%26sr%3D1-1-7efdef4d-9875-47e1-927f-8c2c1c47ed49-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/71cd3Qs3fEL.__AC_SY300_SX300_QL70_FMwebp_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">keyboard</h2>
+    <p class="text-gray-600">$29.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+<!-- Product 8 -->
+  <a href="https://www.amazon.com/sspa/click?ie=UTF8&spc=MToxNTQ5NDAyMjA1MDQyMzAyOjE3NTY0OTI0MDg6c3BfbXRmOjMwMDg1ODMzNjc3MzMwMjo6MDo6&url=%2FTUKAKA-Ergonomic-Computer-Reclining-Adjustable%2Fdp%2FB0DCJK7J2S%2Fref%3Dsr_1_18_sspa%3F_encoding%3DUTF8%26content-id%3Damzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10%26dib%3DeyJ2IjoiMSJ9.nT6IE53AC-z9ZyNjetcZ9JfEnAFeE8TEtERFJzZpfmSwUzzptuAZ7l1Dy5Yf4F0qv5_QeTHASgr98TAlmQVcZFXTx26wpEDRgDRK8bYKA6wmrD8438Nuh6tvXlDwflRSIzk4AQJ7FdbH8JGBLXYPXt5ZPwtsHnMbdV5Li1F2O6DPK0PtfhSke6Ibe7hl9ApORy9HFacNCrhgrMMDNT81yUvH8tvIdTLkykGhMKee8f5jLa75oFvh_4k39rNySsy1JbI1iAUvcwNFj9bt0064EZ97YfoH8qkbYmDaG2FHWvY.h4AVzX_sCH9ql3EKE0JC4JJQBjij6G9mWQ8NVHYTJUw%26dib_tag%3Dse%26keywords%3Dgaming%26pd_rd_r%3Dbbfbd838-dc7b-4d42-b0fd-b7ed76ab017f%26pd_rd_w%3DLcTJT%26pd_rd_wg%3DVajCe%26qid%3D1756492408%26sr%3D8-18-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9tdGY%26psc%3D1" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61Vxm5o9LPL._AC_UL320_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Gaming Chair</h2>
+    <p class="text-gray-600">$129.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+  <!-- Product 9 -->
+  <a href="https://www.amazon.com/BENGOO-Changing-Ergonomic-Computer-Adjustable/dp/B00Z9V0NKC/ref=sr_1_50?_encoding=UTF8&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&dib=eyJ2IjoiMSJ9.fzM7GSxPwjvylh1ze1MUDAJto42O1SCD1bXDrsCcaWrukPBkino5zZSEqJsJEq3HqLBWg7HSdRSA7f0oH2tlZZqM9bELPY0kETiTW_0cB1YbmeKmi9C7N71htpLRsy1CoQsMKCK_OiG3vYM4vrzfV0QOR2z-K8zSjRLoqJQt8WX5FR8kBU5jJlWSKpUE1LtA68TmEBgYrftqBgcZru7oJkKNneUKAYa2T1DveNO2t1fQGZzelvq4czW4Da9tHakR7zgbGsQhqo3YLJNyCKKU97qosvUwKrSgxE3U8YMuCiY.18KGaVzP3aAE9E3j5hZYyyvDHCRIzjTKXM2Da6xAnyE&dib_tag=se&keywords=gaming&pd_rd_r=bbfbd838-dc7b-4d42-b0fd-b7ed76ab017f&pd_rd_w=LcTJT&pd_rd_wg=VajCe&qid=1756492608&sr=8-50&xpid=y3FpnNCCHIOKj" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61tZtPJmEmL._AC_UL320_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Gaming Mouse</h2>
+    <p class="text-gray-600">$9.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+
+    <!-- Product 9 -->
+  <a href="https://www.amazon.com/ASUS-NVIDIA-GeForce-Gaming-Graphics/dp/B0CVCG2VPK/ref=sr_1_73?_encoding=UTF8&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&dib=eyJ2IjoiMSJ9.fzM7GSxPwjvylh1ze1MUDAJto42O1SCD1bXDrsCcaWrukPBkino5zZSEqJsJEq3HqLBWg7HSdRSA7f0oH2tlZZqM9bELPY0kETiTW_0cB1YbmeKmi9C7N71htpLRsy1CoQsMKCK_OiG3vYM4vrzfV0QOR2z-K8zSjRLoqJQt8WX5FR8kBU5jJlWSKpUE1LtA68TmEBgYrftqBgcZru7oJkKNneUKAYa2T1DveNO2t1fQGZzelvq4czW4Da9tHakR7zgbGsQhqo3YLJNyCKKU97qosvUwKrSgxE3U8YMuCiY.18KGaVzP3aAE9E3j5hZYyyvDHCRIzjTKXM2Da6xAnyE&dib_tag=se&keywords=gaming&pd_rd_r=bbfbd838-dc7b-4d42-b0fd-b7ed76ab017f&pd_rd_w=LcTJT&pd_rd_wg=VajCe&qid=1756492608&sr=8-73&xpid=y3FpnNCCHIOKj" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/81mwcITtHBL._AC_UL320_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">RTX 3050</h2>
+    <p class="text-gray-600">$167.98</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+</div>
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-600">© <span id="year-2"></span> Novacart</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html> 
+

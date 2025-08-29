@@ -1,0 +1,44 @@
+ <html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — Novacart</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-white shadow">
+<div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+<a href="index.html" class="font-extrabold text-xl">Nova<span class="text-gray-500">Cart </span></a>
+<nav class="hidden md:flex gap-4 items-center">
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html" class="font-medium">Contact</a>
+<a href="cart.html" class="px-3 py-1.5 bg-gray-900 text-white rounded-lg">Cart (<span id="nav-cart-count-5">0</span>)</a>
+</nav>
+<button id="mobile-open-5" class="md:hidden">☰</button>
+</div>
+</header>
+
+
+<main class="max-w-6xl mx-auto px-4 py-8">
+<h1 class="text-2xl font-bold mb-4">Contact Us</h1>
+<form id="contact-form" class="bg-white rounded-xl shadow p-6 grid grid-cols-1 gap-4">
+<input name="name" placeholder="Your name" class="px-3 py-2 border rounded-lg" required />
+<input name="email" type="email" placeholder="Email" class="px-3 py-2 border rounded-lg" required />
+<textarea name="message" placeholder="Message" rows="6" class="px-3 py-2 border rounded-lg" required></textarea>
+<div class="flex justify-end">
+<button type="submit" class="px-4 py-2 bg-gray-900 text-white rounded-lg">Send</button>
+</div>
+</form>
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-600">© <span id="year-5"></span> Novacart</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

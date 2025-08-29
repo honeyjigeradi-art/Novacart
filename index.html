@@ -1,0 +1,70 @@
+ <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Novacart — Home</title>
+<!-- Tailwind via CDN for quick use (no build step) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-white shadow">
+<div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+<a href="index.html" class="font-extrabold text-xl">Nova<span class="text-gray-500">Cart</span></a>
+<nav class="hidden md:flex gap-4 items-center">
+<a href="index.html" class="hover:underline">Home</a>
+<a href="products.html" class="hover:underline">Products</a>
+<a href="contact.html" class="hover:underline">Contact</a>
+<a href="cart.html" class="px-3 py-1.5 bg-gray-900 text-white rounded-lg">Cart (<span id="nav-cart-count">0</span>)</a>
+</nav>
+<button id="mobile-open" class="md:hidden">☰</button>
+</div>
+</header>
+
+
+<main class="max-w-6xl mx-auto px-4 py-8">
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+<div>
+<h1 class="text-3xl font-bold mb-4">Premium gear for creators</h1>
+<p class="text-gray-600 mb-6">Fast shipping · 14-day returns · Secure payments</p>
+<a href="products.html" class="inline-block bg-gray-900 text-white px-5 py-3 rounded-lg">Shop Now</a>
+</div>
+<div class="aspect-[4/3] bg-gradient-to-br from-indigo-100 to-pink-100 rounded-xl flex items-center justify-center">
+<a href="https://www.amazon.com/PlayStation-4-500GB-Console-Certified-Refurbished/dp/B07D5M7SNW/ref=sr_1_1?crid=1G2J4S7ZBW1RQ&dib=eyJ2IjoiMSJ9.4Dd4bUTNQptFwmC96GvIUROsSIiKCH6ogZiENwTkHO6tP-Wxr55zHBPcHSKuI5sQUIsshlWo-2EP5JCv5HhkjXzng4Vvk3IsrdcMY2hkZiIuWbzAQp1kkv_Hq0AZrqu4wxQfdkQbcoLNDk9fJwIViexqy9Jz8sWKuL-gPVao6yipF1xxVvtpnqzp8RebB-G_RhRO83LlcvM7yl9F-FqEnTSXNlp2VA9PZKBKS_hgVyk.puC3Zh9AtzJRBUWfzUX-8mbxMNE6qvmoZ1GRL-EZFyU&dib_tag=se&keywords=ps4&qid=1756460634&sprefix=%2Caps%2C272&sr=8-1" target="Ps4">
+  <img src="https://m.media-amazon.com/images/I/51ROi4d4puL._SX522_.jpg" 
+       alt="Ps4"
+       style="width:500px; border-radius:10px; cursor:pointer;"> 
+</div>
+</section>
+
+
+<section class="mt-10">
+<h2 class="text-xl font-semibold mb-4">Featured Products</h2>
+<!-- Product 7 -->
+  <a href="https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3MTk4NTIxNzA0NTgxODg0OjE3NTY0OTE5ODU6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDE1NDQ3Mzg4NzkwMjo6MDo6&url=%2FAULA-Keyboard-Backlit-Computer-Windows%2Fdp%2FB0B3RJML38%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.af2622b9-f19b-41dc-b23f-021a373653f2%253Aamzn1.sym.af2622b9-f19b-41dc-b23f-021a373653f2%26crid%3D2EBMO9O298B5F%26cv_ct_cx%3Dkeyboard%26keywords%3Dkeyboard%26pd_rd_i%3DB0B3RJML38%26pd_rd_r%3Dde458296-caf8-4779-ba08-86fe937df513%26pd_rd_w%3DEKFT6%26pd_rd_wg%3DiA8HE%26pf_rd_p%3Daf2622b9-f19b-41dc-b23f-021a373653f2%26pf_rd_r%3D0X80N9F6GEM2BK0C589A%26qid%3D1756491985%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dke%252Caps%252C508%26sr%3D1-1-7efdef4d-9875-47e1-927f-8c2c1c47ed49-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/71cd3Qs3fEL.__AC_SY300_SX300_QL70_FMwebp_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">keyboard</h2>
+    <p class="text-gray-600">$29.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+  <!-- Product 6 -->
+  <a href="https://www.amazon.com/BENGOO-G9000-Controller-Cancelling-Headphones/dp/B01H6GUCCQ/ref=sr_1_12?_encoding=UTF8&content-id=amzn1.sym.edf433e2-b6d4-408e-986d-75239a5ced10&dib=eyJ2IjoiMSJ9.nT6IE53AC-z9ZyNjetcZ9JfEnAFeE8TEtERFJzZpfmSwUzzptuAZ7l1Dy5Yf4F0qv5_QeTHASgr98TAlmQVcZFXTx26wpEDRgDRK8bYKA6wmrD8438Nuh6tvXlDwflRSIzk4AQJ7FdbH8JGBLXYPXt5ZPwtsHnMbdV5Li1F2O6DPK0PtfhSke6Ibe7hl9ApORy9HFacNCrhgrMMDNT81yUvH8tvIdTLkykGhMKee8f5jLa75oFvh_4k39rNySsy1d4loVnK1EzkbTsjZbOKZSBm7XXNTVFzlfqAW_GcSkaU.wkXEyZ3W0_LbxpCnOYOo3Goi5xEPQ8LTiPnqiyFbtts&dib_tag=se&keywords=gaming&pd_rd_r=bbfbd838-dc7b-4d42-b0fd-b7ed76ab017f&pd_rd_w=LcTJT&pd_rd_wg=VajCe&qid=1756491332&sr=8-12" target="_blank" class="block bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+    <img src="https://m.media-amazon.com/images/I/61LMoWAyWRL._AC_SX425_.jpg" alt="iPhone 14" class="w-full h-48 object-contain mb-3">
+    <h2 class="font-semibold text-lg">Headphones</h2>
+    <p class="text-gray-600">$18.99</p>
+    <button class="mt-2 w-full bg-gray-900 text-white py-1.5 rounded-lg">Add to Cart</button>
+  </a>
+<div id="featured-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+</section>
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-600">© <span id="year"></span> NovaCart— Built by you</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html> 
